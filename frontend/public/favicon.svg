@@ -1,0 +1,15 @@
+<svg width="48" height="48" viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="160" cy="160" r="88" fill="none" stroke="#22c55e" stroke-width="10"/>
+  <line x1="228" y1="228" x2="272" y2="272" stroke="#22c55e" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="160" cy="160" r="78" fill="#f0fdf4"/>
+  <path d="M160 100 C195 108, 210 135, 205 168 C200 200, 178 218, 160 220 C142 218, 120 200, 115 168 C110 135, 125 108, 160 100 Z" fill="#22c55e"/>
+  <line x1="160" y1="220" x2="160" y2="238" stroke="#16a34a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M160 108 C160 150, 160 185, 160 218" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M160 135 C148 130, 130 132, 122 140" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+  <path d="M160 155 C146 148, 126 150, 118 160" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+  <path d="M160 175 C148 170, 130 172, 123 180" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+  <path d="M160 135 C172 130, 190 132, 198 140" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+  <path d="M160 155 C174 148, 194 150, 202 160" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+  <path d="M160 175 C172 170, 190 172, 197 180" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+  <line x1="112" y1="160" x2="208" y2="160" stroke="#bbf7d0" stroke-width="1.5" opacity="0.6"/>
+</svg>

@@ -1,0 +1,491 @@
+{
+  "metadata": {
+    "evaluated_at": "2026-03-20T17:55:48.314244+00:00",
+    "judge_model": "gpt-4o-mini",
+    "total_pairs": 51,
+    "errors": 0
+  },
+  "summary": {
+    "avg_context_relevance": 0.7804,
+    "avg_faithfulness": 0.7706,
+    "by_difficulty": {
+      "easy": {
+        "avg_relevance": 0.913,
+        "avg_faithfulness": 0.913,
+        "count": 23
+      },
+      "medium": {
+        "avg_relevance": 0.25,
+        "avg_faithfulness": 0.0,
+        "count": 2
+      },
+      "hard": {
+        "avg_relevance": 0.7038,
+        "avg_faithfulness": 0.7038,
+        "count": 26
+      }
+    },
+    "passed": true
+  },
+  "pairs": [
+    {
+      "id": "qa_002",
+      "question": "I ate a homemade Vegetable Egg Pancake, would you say it’s high in fat?",
+      "difficulty": "medium",
+      "context_relevance": 0.5,
+      "faithfulness": 0.0,
+      "reasoning": "The retrieved context provides information about the fat content of two different vegetable egg pancakes, but it does not specify which one corresponds to the homemade Vegetable Egg Pancake mentioned in the question. Therefore, while there is relevant information about fat content, it is not directly applicable to the specific dish in question, leading to a partial relevance score. Additionally, the expected answer cannot be derived solely from the retrieved context due to the ambiguity in the specific dish referenced.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_003",
+      "question": "Is Crawfish and Noodles a suitable meal for weight loss considering its fat‑to‑protein ratio?",
+      "difficulty": "hard",
+      "context_relevance": 0.8,
+      "faithfulness": 0.8,
+      "reasoning": "The retrieved context provides relevant information about the nutritional content of different crawfish and noodle dishes, including calories, protein, and fat content. However, the expected answer incorrectly states the protein amount as 80 g, which is not supported by the retrieved context. The fat-to-protein ratio can be calculated from the provided data, but the total calorie count mentioned in the expected answer does not match any of the retrieved dishes. Therefore, while the context is mostly relevant, the faithfulness is affected by the inaccuracies in the expected answer.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_004",
+      "question": "I had 350 g of black currants today. How many grams of carbohydrates are in that portion?",
+      "difficulty": "easy",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific nutritional information for 350 g of black currants, including the amount of carbohydrates, which is 15 g. Therefore, the expected answer can be directly derived from the context.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_005",
+      "question": "Is Grilled Meat Skewers a suitable meal for someone following a high‑protein, low‑fat diet?",
+      "difficulty": "hard",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific nutritional information about the Grilled Meat Skewers, including protein and fat content, which are essential for evaluating its suitability for a high-protein, low-fat diet. The expected answer accurately reflects the information given in the context.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_007",
+      "question": "How many calories are in a serving of coconut ice cream?",
+      "difficulty": "easy",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific information about a dish called 'Coconut Ice Cream,' including its calorie content of 300 kcal, which directly answers the question.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_008",
+      "question": "I had vegetable spread on toast with bulgur for dinner; would you say it’s high in carbs?",
+      "difficulty": "medium",
+      "context_relevance": 0.0,
+      "faithfulness": 0.0,
+      "reasoning": "The retrieved context does not provide any information about the specific meal of vegetable spread on toast with bulgur. Therefore, it lacks relevance to the question. Additionally, the expected answer cannot be derived from the provided context, as it does not mention the carbohydrate content of the meal in question.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_009",
+      "question": "Would a Squash Salad be a good low‑fat choice for a light lunch?",
+      "difficulty": "hard",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific nutritional information about the Squash Salad, including its fat content of 5.0g, which supports the conclusion that it is a low-fat option suitable for a light lunch.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_010",
+      "question": "What is the protein‑to‑fat ratio of the Salmon with Green Vegetables dish?",
+      "difficulty": "hard",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides the necessary information about the Salmon with Green Vegetables dish, including the amounts of protein and fat. The expected answer can be directly derived from this information, as it states that the dish contains 30 g of protein and 20 g of fat, leading to a protein-to-fat ratio of 1.5:1.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_011",
+      "question": "I ate the eggs with cucumbers for lunch—does that count as a high‑fat meal?",
+      "difficulty": "hard",
+      "context_relevance": 0.0,
+      "faithfulness": 0.0,
+      "reasoning": "The retrieved context does not provide the necessary information to determine if the meal counts as high-fat, as it lacks specific details about the fat content and calorie breakdown for the meal in question.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_012",
+      "question": "I ordered the Bacon Cheeseburger at a restaurant, which is grilled and has bacon, cheddar cheese, pickles, and sauce. Is this burger high in fat?",
+      "difficulty": "easy",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific information about the Bacon Cheeseburger, including its fat content of 45.0g, which is sufficient to determine that it is high in fat for a single meal.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_013",
+      "question": "I ate a homemade bread made with flour, water, yeast, and salt. Was it high in fat?",
+      "difficulty": "hard",
+      "context_relevance": 0.0,
+      "faithfulness": 0.0,
+      "reasoning": "The retrieved context discusses fried bread and high fiber bread, neither of which matches the homemade bread made with flour, water, yeast, and salt. Therefore, it does not provide relevant information to determine the fat content of the specified bread.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_015",
+      "question": "I had Beef Stir-Fry with Fries for dinner; how much fat does it contain?",
+      "difficulty": "easy",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context includes multiple entries for 'Beef Stir-Fry with Fries' with varying fat content. The second entry specifically lists 25.0g of fat for a portion that closely matches the expected dish, making it relevant and faithful to the question.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_016",
+      "question": "Is chicken with dumplings and soup a high-protein meal?",
+      "difficulty": "hard",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific information about the protein content of the dish 'Chicken with dumplings and soup,' stating it contains 50.0 g of protein per serving, which directly answers the question regarding whether it is a high-protein meal.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_017",
+      "question": "Can you tell me the fat‑to‑protein ratio for garlic toast?",
+      "difficulty": "hard",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides the necessary information about the fat and protein content of garlic toast, allowing for the calculation of the fat-to-protein ratio.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_019",
+      "question": "Is High-Protein Milk a good snack for building muscle without adding too much fat to my diet?",
+      "difficulty": "hard",
+      "context_relevance": 0.0,
+      "faithfulness": 0.0,
+      "reasoning": "The retrieved context does not mention High-Protein Milk or provide relevant nutritional information about it. Instead, it discusses other snacks with different protein and fat content, which does not help in evaluating High-Protein Milk specifically.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_021",
+      "question": "How much fat does the Mixed Meat Stir Fry with chicken, fried dough, and vegetables contain?",
+      "difficulty": "easy",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific information about the Mixed Meat Stir Fry, including its fat content of 30.0g, which directly answers the question.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_022",
+      "question": "Are decorative cookies a good snack for boosting my protein while keeping fat low?",
+      "difficulty": "hard",
+      "context_relevance": 0.5,
+      "faithfulness": 0.5,
+      "reasoning": "The retrieved context provides information about the protein and fat content of various cookies, which is relevant to the question. However, it does not specifically mention decorative cookies or their nutritional values, making it less relevant. The expected answer can be partially derived from the context, but it lacks specific details about decorative cookies.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_023",
+      "question": "I had the restaurant's Dessert with Egg; how much fat does it have?",
+      "difficulty": "easy",
+      "context_relevance": 0.0,
+      "faithfulness": 0.0,
+      "reasoning": "The retrieved context does not mention a dessert specifically called 'Dessert with Egg,' nor does it provide any information about its fat content. Therefore, it is not relevant to the question and does not allow for a faithful derivation of the expected answer.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_024",
+      "question": "Is Noodle Stir Fry a good choice for a low‑carb diet?",
+      "difficulty": "hard",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides multiple examples of Noodle Stir Fry dishes, all of which contain high amounts of carbohydrates (70g to 80g). This information is sufficient to conclude that Noodle Stir Fry is not a good choice for a low-carb diet.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_025",
+      "question": "I ate the homemade Seafood and Meat Platter with crawfish, beef, chicken, and vegetables. How much fat does it contain?",
+      "difficulty": "easy",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific information about the Seafood and Meat Platter, including its fat content of 30.0g, which directly answers the question.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_026",
+      "question": "What are the protein and fat amounts in the pasta with cream sauce and ham dish?",
+      "difficulty": "easy",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific nutritional information for the dish 'Pasta with Cream Sauce and Ham,' including the amounts of protein and fat, which directly answers the question.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_028",
+      "question": "Is the bacon cheeseburger with fries a good choice for a high‑protein, low‑fat meal based on its nutrition facts?",
+      "difficulty": "hard",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides the necessary nutrition facts for the bacon cheeseburger with fries, including protein, fat, and carbohydrate content. The expected answer accurately reflects the information given in the context, concluding that while the protein content is decent, the high fat and carbohydrate levels make it unsuitable for a high-protein, low-fat meal.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_029",
+      "question": "I had a sausage platter with fries at a restaurant; how many grams of fat does it contain?",
+      "difficulty": "easy",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific information about the sausage platter with fries, including the amount of fat it contains (45.0g). Therefore, the answer can be directly derived from the context.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_031",
+      "question": "I ate a homemade braised liver with bell peppers and onions; how much fat does it contain?",
+      "difficulty": "easy",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific nutritional information for a dish that matches the description of 'braised liver with bell peppers and onions,' including the amount of fat, which is 20 g. Therefore, the answer can be directly derived from the context.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_032",
+      "question": "What are the protein and fat amounts in a serving of Cheese Pistachio Swiss Roll?",
+      "difficulty": "easy",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific information about the Cheese Pistachio Swiss Roll, including its protein and fat content per serving, which directly answers the question.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_034",
+      "question": "I'm trying to keep my protein intake below 30 g per meal—does a serving of pilaf with meat stay within that limit?",
+      "difficulty": "hard",
+      "context_relevance": 0.0,
+      "faithfulness": 0.0,
+      "reasoning": "The retrieved context does not contain any information about a serving of pilaf with meat, nor does it provide relevant protein content for that specific dish. Therefore, it cannot be used to determine if the protein intake stays below 30 g per meal.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_035",
+      "question": "What is the fat‑to‑protein ratio of the Stir‑fried Crustaceans with Vegetables dish?",
+      "difficulty": "hard",
+      "context_relevance": 0.0,
+      "faithfulness": 0.0,
+      "reasoning": "The retrieved context does not provide information about a dish specifically named 'Stir-fried Crustaceans with Vegetables.' Instead, it includes details about similar dishes, but none of them match the exact name or provide the necessary fat and protein values for the specified dish. Therefore, the context is not relevant, and the expected answer cannot be derived from the provided information.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_036",
+      "question": "Is Braised Meat with Fried Tofu a good choice for someone trying to keep their fat intake low?",
+      "difficulty": "hard",
+      "context_relevance": 0.0,
+      "faithfulness": 0.0,
+      "reasoning": "The retrieved context does not mention Braised Meat with Fried Tofu at all, nor does it provide any information about its fat content. Therefore, it is not relevant to the question and does not allow for a faithful derivation of the expected answer.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_037",
+      "question": "I ate a homemade steamed Purple Sweet Potato Bun. How much fat does it contain?",
+      "difficulty": "easy",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific information about the fat content of the homemade Purple Sweet Potato Buns, stating it contains 5.0g of fat, which directly answers the question.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_038",
+      "question": "Is the Matcha Birthday Cake a good option for boosting protein while keeping carbs low?",
+      "difficulty": "hard",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific nutritional information about the Matcha Birthday Cake, including its protein and carbohydrate content, which directly addresses the question of whether it is a good option for boosting protein while keeping carbs low. The expected answer accurately reflects the information given in the context.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_039",
+      "question": "Is the Assorted Meat Cuts meal suitable for a low‑carb diet given its macronutrient breakdown?",
+      "difficulty": "hard",
+      "context_relevance": 0.0,
+      "faithfulness": 0.0,
+      "reasoning": "The retrieved context does not mention an 'Assorted Meat Cuts' meal, nor does it provide a macronutrient breakdown that aligns with the expected answer. The information provided pertains to different meat dishes, but none of them contain 0 g of carbohydrates or a total of 70 g of protein and 60 g of fat as stated in the expected answer.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_040",
+      "question": "I just ate a serving of Sweet Spiced Dumplings as a snack—does that count as a high‑fat food?",
+      "difficulty": "hard",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific nutritional information about the Sweet Spiced Dumplings, including the amount of fat (15g) and total calories (300 kcal). This allows for the calculation of the fat's contribution to the total calories, confirming that the dish is relatively high in fat.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_041",
+      "question": "I ate 350 g of plain flour. According to its nutrition facts, how much protein does that serving contain?",
+      "difficulty": "easy",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific information about the protein content in a 350 g serving of flour, stating it contains 10.0 g of protein. The expected answer accurately reflects this information.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_042",
+      "question": "I had a boiled root vegetable dish for lunch; is the root vegetable dish low in fat?",
+      "difficulty": "hard",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides information about the fat content of the boiled root vegetable dish, which is 0.5 g. This directly answers the question regarding whether the dish is low in fat.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_043",
+      "question": "How much fat does the Tofu Rice Bowl contain per serving?",
+      "difficulty": "easy",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific information about the Tofu Rice Bowl, including its fat content of 10.0g per serving, which directly answers the question.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_044",
+      "question": "What is the fat content in a 300 g serving of stuffed arepas?",
+      "difficulty": "easy",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific nutritional information for a 300 g serving of stuffed arepas, including the fat content of 15 g, which directly answers the question.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_045",
+      "question": "I had braised pork knuckle with noodles for lunch—how much fat does that meal have?",
+      "difficulty": "easy",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific nutritional information for the dish 'Braised Pork Knuckle with Noodles,' including the amount of fat, which is 40.0 g. This directly answers the question about the fat content of the meal.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_046",
+      "question": "Is Spicy Beef Tofu Stew a good meal for weight loss given its fat‑to‑protein ratio?",
+      "difficulty": "hard",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides detailed nutritional information about the Spicy Beef Tofu Stew, including its protein and fat content, which are essential for calculating the fat-to-protein ratio. The expected answer accurately reflects this information and derives the conclusion about its suitability for weight loss based on the provided data.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_047",
+      "question": "I just ate a Savory Potato Cake. Does it contain a lot of fat?",
+      "difficulty": "hard",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific nutritional information about the Savory Potato Cake, including its fat content of 15 g, which directly answers the question regarding whether it contains a lot of fat. The expected answer accurately reflects the information given in the context.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_048",
+      "question": "What is the protein‑to‑fat ratio in the Stir‑fried Pork with Dried Chili dish?",
+      "difficulty": "hard",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides the necessary information about the protein and fat content of the Stir-fried Pork with Dried Chili dish, allowing for the calculation of the protein-to-fat ratio.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_049",
+      "question": "How much fat does the restaurant dish Crab with Noodles contain?",
+      "difficulty": "easy",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context contains the nutritional information for the dish 'Crab with Noodles', including the amount of fat, which is 30.0g. The expected answer can be directly derived from this information.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_050",
+      "question": "Is Moutai Ice Cream relatively high in fat compared to its protein content?",
+      "difficulty": "hard",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific nutritional information for Moutai Ice Cream, including the amounts of fat and protein, which allows for a direct comparison. The expected answer accurately reflects the information given in the context.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_051",
+      "question": "I just had a slice of blueberry shortcake. How many grams of fat does it have?",
+      "difficulty": "easy",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific information about the blueberry shortcake, including its fat content of 15.0g, which directly answers the question.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_053",
+      "question": "Is Fried Fish and Sliced Meat a good meal for muscle gain considering its protein and fat amounts?",
+      "difficulty": "hard",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific nutritional information about the dish 'Fried Fish and Sliced Meat,' including protein, fat, and calorie content, which are essential for evaluating its suitability for muscle gain. The expected answer accurately reflects this information and derives its conclusions based on the provided data.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_054",
+      "question": "Is crawfish rice a good option for a high‑protein, low‑fat meal?",
+      "difficulty": "hard",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides detailed nutritional information about crawfish rice, including protein, fat, and calorie content, which directly addresses the question about its suitability as a high-protein, low-fat meal. The expected answer can be accurately derived from the provided data.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_055",
+      "question": "Considering it has 25 g of protein and 20 g of fat, is Sushi Cake a good option for someone who wants to boost protein intake while keeping fat low?",
+      "difficulty": "hard",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific nutritional information about the Sushi Cake, including its protein and fat content, which directly addresses the question about its suitability for boosting protein intake while keeping fat low. The expected answer accurately reflects the information given in the context.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_056",
+      "question": "Can you tell me how many grams of carbohydrates are in the homemade Rice Rolls with Soup?",
+      "difficulty": "easy",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific information about the Rice Rolls with Soup, including the amount of carbohydrates (70.0g), which directly answers the question.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_057",
+      "question": "I had a Milk Bar Bun, how many grams of fat does it contain?",
+      "difficulty": "easy",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific information about the Milk Bar Bun, including its fat content of 5.0g per 100g serving, which directly answers the question.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_058",
+      "question": "I had Grilled Meat with Corn at a restaurant; how many grams of fat does it contain?",
+      "difficulty": "easy",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific information about the dish 'Grilled Meat with Corn', including its fat content of 20.0g, which directly answers the question.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_059",
+      "question": "How many grams of protein are in the Grilled Chicken Skewers with Sides?",
+      "difficulty": "easy",
+      "context_relevance": 0.0,
+      "faithfulness": 0.0,
+      "reasoning": "The retrieved context does not provide information specifically about 'Grilled Chicken Skewers with Sides.' It only includes details about 'Grilled Chicken Skewers' and other skewers, but does not mention any sides or the total protein content for the dish in question.",
+      "status": "ok"
+    },
+    {
+      "id": "qa_060",
+      "question": "Does Stir-fried Sweet and Sour Vegetables contain a lot of fat?",
+      "difficulty": "easy",
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "reasoning": "The retrieved context provides specific nutritional information for Stir-fried Sweet and Sour Vegetables, including the amount of fat (20.0g), which directly answers the question.",
+      "status": "ok"
+    }
+  ]
+}

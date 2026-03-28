@@ -1,0 +1,421 @@
+{
+  "metadata": {
+    "seed": 42,
+    "num_samples": 60,
+    "model": "gpt-oss:120b-cloud",
+    "critic_model": "gpt-oss:120b-cloud",
+    "max_attempts": 3,
+    "generated_at": "2026-03-20T17:40:51.039212+00:00",
+    "total_pairs": 51
+  },
+  "pairs": [
+    {
+      "id": "qa_002",
+      "question": "I ate a homemade Vegetable Egg Pancake, would you say it’s high in fat?",
+      "answer": "The pancake contains 15 g of fat, which accounts for about 54 % of its 250 kcal, so it can be considered relatively high in fat.",
+      "difficulty": "medium",
+      "source_document": "Dish: Vegetable Egg Pancake\nType: Homemade food\nCooking method: pan-frying\nIngredients: eggs, green onions, vegetables\nPortions: eggs:200g, vegetables:100g\nCalories: 250 kcal\nProtein: 20.0g\nFat: 15.0g\nCarbohydrates: 10.0g",
+      "attempts_needed": 1
+    },
+    {
+      "id": "qa_003",
+      "question": "Is Crawfish and Noodles a suitable meal for weight loss considering its fat‑to‑protein ratio?",
+      "answer": "Crawfish and Noodles provides 50 g of fat and 80 g of protein, giving a fat‑to‑protein ratio of about 0.62 (≈0.6). Because the protein amount exceeds the fat, the ratio is favorable for a weight‑loss diet. However, the dish is also 1200 kcal total, which is relatively high for a single meal, so it would only be appropriate for weight loss if the rest of your daily intake stays low enough to stay within your calorie target.",
+      "difficulty": "hard",
+      "source_document": "Dish: Crawfish and Noodles\nType: Restaurant food\nCooking method: boiled and steamed\nIngredients: crawfish, noodles, steamed buns, spices\nPortions: crawfish:500g, noodles:200g, buns:100g\nCalories: 1200 kcal\nProtein: 80.0g\nFat: 50.0g\nCarbohydrates: 150.0g",
+      "attempts_needed": 1
+    },
+    {
+      "id": "qa_004",
+      "question": "I had 350 g of black currants today. How many grams of carbohydrates are in that portion?",
+      "answer": "The document states that 350 g of black currants provides 15 g of carbohydrates.",
+      "difficulty": "easy",
+      "source_document": "Dish: Black Currants\nType: Raw vegetables and fruits\nCooking method: Raw\nIngredients: black currants\nPortions: black currants: 350g\nCalories: 70 kcal\nProtein: 1.0g\nFat: 0.5g\nCarbohydrates: 15.0g",
+      "attempts_needed": 3
+    },
+    {
+      "id": "qa_005",
+      "question": "Is Grilled Meat Skewers a suitable meal for someone following a high‑protein, low‑fat diet?",
+      "answer": "Grilled Meat Skewers provide 20 g of protein and 15 g of fat, giving a protein‑to‑fat ratio of about 1.3:1. While the protein content is decent, the fat amount is relatively high, so it may not be the best choice for a strictly low‑fat diet.",
+      "difficulty": "hard",
+      "source_document": "Dish: Grilled Meat Skewers\nType: Restaurant food\nCooking method: Grilling\nIngredients: meat, green onions, sauce\nPortions: meat:200g, sauce:50g\nCalories: 250 kcal\nProtein: 20.0g\nFat: 15.0g\nCarbohydrates: 5.0g",
+      "attempts_needed": 1
+    },
+    {
+      "id": "qa_007",
+      "question": "How many calories are in a serving of coconut ice cream?",
+      "answer": "A serving of coconut ice cream contains 300 kcal.",
+      "difficulty": "easy",
+      "source_document": "Dish: Coconut Ice Cream\nType: Restaurant food\nCooking method: served fresh\nIngredients: coconut, ice cream\nPortions: coconut:200g, ice cream:100g\nCalories: 300 kcal\nProtein: 3.0g\nFat: 20.0g\nCarbohydrates: 30.0g",
+      "attempts_needed": 1
+    },
+    {
+      "id": "qa_008",
+      "question": "I had vegetable spread on toast with bulgur for dinner; would you say it’s high in carbs?",
+      "answer": "Yes, the meal contains 90 g of carbohydrates, which is a relatively high amount for a single serving.",
+      "difficulty": "medium",
+      "source_document": "Dish: Vegetable Spread on Toast with Bulgur\nType: Homemade food\nCooking method: Baking and boiling\nIngredients: bread, bulgur, vegetable spread, zucchini patties\nPortions: bread:100g, bulgur:150g, vegetable spread:100g\nCalories: 600 kcal\nProtein: 20.0g\nFat: 15.0g\nCarbohydrates: 90.0g",
+      "attempts_needed": 1
+    },
+    {
+      "id": "qa_009",
+      "question": "Would a Squash Salad be a good low‑fat choice for a light lunch?",
+      "answer": "Yes, with only 5 g of fat per serving, Squash Salad is a low‑fat option suitable for a light lunch.",
+      "difficulty": "hard",
+      "source_document": "Dish: Squash Salad\nType: Homemade food\nCooking method: raw and mixed\nIngredients: squash, basil, cucumber, dipping sauce\nPortions: squash:300g, herbs:50g, dipping sauce:50g\nCalories: 250 kcal\nProtein: 3.0g\nFat: 5.0g\nCarbohydrates: 45.0g",
+      "attempts_needed": 1
+    },
+    {
+      "id": "qa_010",
+      "question": "What is the protein‑to‑fat ratio of the Salmon with Green Vegetables dish?",
+      "answer": "The dish contains 30 g of protein and 20 g of fat, giving a protein‑to‑fat ratio of 1.5 : 1.",
+      "difficulty": "hard",
+      "source_document": "Dish: Salmon with Green Vegetables\nType: Homemade food\nCooking method: Baked or sautéed\nIngredients: salmon, green beans, scallions\nPortions: salmon:200g, green vegetables:150g\nCalories: 350 kcal\nProtein: 30.0g\nFat: 20.0g\nCarbohydrates: 10.0g",
+      "attempts_needed": 3
+    },
+    {
+      "id": "qa_011",
+      "question": "I ate the eggs with cucumbers for lunch—does that count as a high‑fat meal?",
+      "answer": "The dish contains 15 g of fat, which provides about 135 kcal (15 g × 9 kcal/g). Since the total energy of the meal is 250 kcal, fat contributes roughly 54 % of the calories. That proportion makes the meal relatively high in fat for its size.",
+      "difficulty": "hard",
+      "source_document": "Dish: Eggs with Cucumbers\nType: Homemade food\nCooking method: Raw\nIngredients: eggs, cucumbers\nPortions: eggs:200g, cucumbers:150g\nCalories: 250 kcal\nProtein: 20.0g\nFat: 15.0g\nCarbohydrates: 10.0g",
+      "attempts_needed": 2
+    },
+    {
+      "id": "qa_012",
+      "question": "I ordered the Bacon Cheeseburger at a restaurant, which is grilled and has bacon, cheddar cheese, pickles, and sauce. Is this burger high in fat?",
+      "answer": "Yes, the Bacon Cheeseburger contains 45.0 g of fat, which is a high amount for a single meal.",
+      "difficulty": "easy",
+      "source_document": "Dish: Bacon Cheeseburger\nType: Restaurant food\nCooking method: Grilled\nIngredients: burger patty, bacon, cheddar cheese, pickles, burger bun, sauce\nPortions: burger:250g, bacon:50g, cheese:30g, pickles:20g, sauce:20g\nCalories: 800 kcal\nProtein: 40.0g\nFat: 45.0g\nCarbohydrates: 50.0g",
+      "attempts_needed": 2
+    },
+    {
+      "id": "qa_013",
+      "question": "I ate a homemade bread made with flour, water, yeast, and salt. Was it high in fat?",
+      "answer": "The bread contains 10 g of fat per 300 g portion.",
+      "difficulty": "hard",
+      "source_document": "Dish: Dough or Bread\nType: Homemade food\nCooking method: Baking\nIngredients: flour, water, yeast, salt\nPortions: dough:300g\nCalories: 250 kcal\nProtein: 5.0g\nFat: 10.0g\nCarbohydrates: 35.0g",
+      "attempts_needed": 2
+    },
+    {
+      "id": "qa_015",
+      "question": "I had Beef Stir-Fry with Fries for dinner; how much fat does it contain?",
+      "answer": "Beef Stir-Fry with Fries contains 25 g of fat.",
+      "difficulty": "easy",
+      "source_document": "Dish: Beef Stir-Fry with Fries\nType: Homemade food\nCooking method: Stir-frying\nIngredients: beef, bell peppers, onions, fries, sauces\nPortions: beef:200g, vegetables:150g, fries:100g\nCalories: 600 kcal\nProtein: 40.0g\nFat: 25.0g\nCarbohydrates: 50.0g",
+      "attempts_needed": 3
+    },
+    {
+      "id": "qa_016",
+      "question": "Is chicken with dumplings and soup a high-protein meal?",
+      "answer": "The document reports that the dish contains 50.0 g of protein per serving.",
+      "difficulty": "hard",
+      "source_document": "Dish: Chicken with dumplings and soup\nType: Restaurant food\nCooking method: boiled and fried\nIngredients: chicken, dumplings, noodles, broth, vegetables\nPortions: chicken:200g, dumplings:150g, soup:250g\nCalories: 800 kcal\nProtein: 50.0g\nFat: 30.0g\nCarbohydrates: 70.0g",
+      "attempts_needed": 2
+    },
+    {
+      "id": "qa_017",
+      "question": "Can you tell me the fat‑to‑protein ratio for garlic toast?",
+      "answer": "Garlic toast contains 10.0 g of fat and 6.0 g of protein, which gives a fat‑to‑protein ratio of about 1.7 : 1.",
+      "difficulty": "hard",
+      "source_document": "Dish: Garlic Toast\nType: Homemade food\nCooking method: Baking\nIngredients: bread, garlic, olive oil\nPortions: bread:200g, garlic:10g\nCalories: 300 kcal\nProtein: 6.0g\nFat: 10.0g\nCarbohydrates: 45.0g",
+      "attempts_needed": 3
+    },
+    {
+      "id": "qa_019",
+      "question": "Is High-Protein Milk a good snack for building muscle without adding too much fat to my diet?",
+      "answer": "High-Protein Milk provides 8 g of protein and 8 g of fat per 250 ml serving, delivering a solid protein boost but also a moderate amount of fat. It can be suitable for muscle building if you keep the rest of your day's fat intake low, but it isn’t a low‑fat option.",
+      "difficulty": "hard",
+      "source_document": "Dish: High-Protein Milk\nType: Packaged food\nCooking method: None\nIngredients: milk\nPortions: milk:250ml\nCalories: 150 kcal\nProtein: 8.0g\nFat: 8.0g\nCarbohydrates: 12.0g",
+      "attempts_needed": 1
+    },
+    {
+      "id": "qa_021",
+      "question": "How much fat does the Mixed Meat Stir Fry with chicken, fried dough, and vegetables contain?",
+      "answer": "The Mixed Meat Stir Fry contains 30.0 g of fat.",
+      "difficulty": "easy",
+      "source_document": "Dish: Mixed Meat Stir Fry\nType: Homemade food\nCooking method: stir-frying\nIngredients: chicken, fried dough, vegetables, spices\nPortions: chicken:300g, fried item:100g, vegetables:200g\nCalories: 600 kcal\nProtein: 40.0g\nFat: 30.0g\nCarbohydrates: 50.0g",
+      "attempts_needed": 2
+    },
+    {
+      "id": "qa_022",
+      "question": "Are decorative cookies a good snack for boosting my protein while keeping fat low?",
+      "answer": "Decorative cookies provide only 3 g of protein and 10 g of fat per 200 g serving, which is low protein and relatively high fat, so they are not an ideal snack for increasing protein intake while keeping fat low.",
+      "difficulty": "hard",
+      "source_document": "Dish: Decorative Cookies\nType: Homemade food\nCooking method: Baking\nIngredients: flour, sugar, butter, cream, food coloring\nPortions: cookies:200g\nCalories: 250 kcal\nProtein: 3.0g\nFat: 10.0g\nCarbohydrates: 35.0g",
+      "attempts_needed": 1
+    },
+    {
+      "id": "qa_023",
+      "question": "I had the restaurant's Dessert with Egg; how much fat does it have?",
+      "answer": "The Dessert with Egg contains 10.0 g of fat per 200 g serving.",
+      "difficulty": "easy",
+      "source_document": "Dish: Dessert with Egg\nType: Restaurant food\nCooking method: Chilled\nIngredients: cream, sugar, egg, chocolate\nPortions: dessert:200g\nCalories: 250 kcal\nProtein: 5.0g\nFat: 10.0g\nCarbohydrates: 35.0g",
+      "attempts_needed": 2
+    },
+    {
+      "id": "qa_024",
+      "question": "Is Noodle Stir Fry a good choice for a low‑carb diet?",
+      "answer": "No, Noodle Stir Fry is not low in carbs—it contains 80 g of carbohydrates, which is relatively high for a low‑carb diet.",
+      "difficulty": "hard",
+      "source_document": "Dish: Noodle Stir Fry\nType: Restaurant food\nCooking method: stir-fried\nIngredients: noodles, chicken, mushrooms, vegetables, sauce\nPortions: noodles:300g, chicken:100g, vegetables:50g\nCalories: 600 kcal\nProtein: 25.0g\nFat: 15.0g\nCarbohydrates: 80.0g",
+      "attempts_needed": 1
+    },
+    {
+      "id": "qa_025",
+      "question": "I ate the homemade Seafood and Meat Platter with crawfish, beef, chicken, and vegetables. How much fat does it contain?",
+      "answer": "The Seafood and Meat Platter contains 30.0 g of fat.",
+      "difficulty": "easy",
+      "source_document": "Dish: Seafood and Meat Platter\nType: Homemade food\nCooking method: boiled and stir-fried\nIngredients: crawfish, beef, chicken, vegetables\nPortions: crawfish:500g, meat:300g\nCalories: 800 kcal\nProtein: 50.0g\nFat: 30.0g\nCarbohydrates: 70.0g",
+      "attempts_needed": 3
+    },
+    {
+      "id": "qa_026",
+      "question": "What are the protein and fat amounts in the pasta with cream sauce and ham dish?",
+      "answer": "The dish contains 40.0 g of protein and 30.0 g of fat.",
+      "difficulty": "easy",
+      "source_document": "Dish: Pasta with Cream Sauce and Ham\nType: Restaurant food\nCooking method: boiled and sautéed\nIngredients: pasta, cream sauce, ham, bacon, cheese, vegetables\nPortions: pasta:300g, ham:100g, sauce:50g\nCalories: 800 kcal\nProtein: 40.0g\nFat: 30.0g\nCarbohydrates: 90.0g",
+      "attempts_needed": 2
+    },
+    {
+      "id": "qa_028",
+      "question": "Is the bacon cheeseburger with fries a good choice for a high‑protein, low‑fat meal based on its nutrition facts?",
+      "answer": "The meal provides 40 g of protein, which is decent, but it also has 45 g of fat and 60 g of carbs, resulting in a high‑fat, high‑carb profile. So it isn’t ideal if you’re aiming for a high‑protein, low‑fat meal.",
+      "difficulty": "hard",
+      "source_document": "Dish: Bacon Cheeseburger with Fries\nType: Restaurant food\nCooking method: Grilled and fried\nIngredients: beef patty, bacon, cheddar cheese, lettuce, tomato, onion, burger bun, french fries\nPortions: burger:300g, fries:150g\nCalories: 800 kcal\nProtein: 40.0g\nFat: 45.0g\nCarbohydrates: 60.0g",
+      "attempts_needed": 1
+    },
+    {
+      "id": "qa_029",
+      "question": "I had a sausage platter with fries at a restaurant; how many grams of fat does it contain?",
+      "answer": "The sausage platter with fries contains 45.0 g of fat.",
+      "difficulty": "easy",
+      "source_document": "Dish: Sausage Platter with Fries\nType: Restaurant food\nCooking method: Fried and grilled\nIngredients: sausages, fries, ketchup\nPortions: sausages:400g, fries:200g\nCalories: 800 kcal\nProtein: 30.0g\nFat: 45.0g\nCarbohydrates: 60.0g",
+      "attempts_needed": 2
+    },
+    {
+      "id": "qa_031",
+      "question": "I ate a homemade braised liver with bell peppers and onions; how much fat does it contain?",
+      "answer": "According to the document, the dish contains 20 g of fat.",
+      "difficulty": "easy",
+      "source_document": "Dish: Braised Liver with Vegetables\nType: Homemade food\nCooking method: Braised\nIngredients: liver, bell peppers, onions, spices\nPortions: liver:200g, vegetables:150g\nCalories: 350 kcal\nProtein: 25.0g\nFat: 20.0g\nCarbohydrates: 10.0g",
+      "attempts_needed": 3
+    },
+    {
+      "id": "qa_032",
+      "question": "What are the protein and fat amounts in a serving of Cheese Pistachio Swiss Roll?",
+      "answer": "The Cheese Pistachio Swiss Roll contains 5.0 g of protein and 20.0 g of fat per 200 g serving.",
+      "difficulty": "easy",
+      "source_document": "Dish: Cheese Pistachio Swiss Roll\nType: Packaged food\nCooking method: Baking\nIngredients: cheese, pistachios, cake, cream\nPortions: Swiss roll:200g\nCalories: 350 kcal\nProtein: 5.0g\nFat: 20.0g\nCarbohydrates: 30.0g",
+      "attempts_needed": 3
+    },
+    {
+      "id": "qa_034",
+      "question": "I'm trying to keep my protein intake below 30 g per meal—does a serving of pilaf with meat stay within that limit?",
+      "answer": "Yes. One portion of pilaf with meat contains 25 g of protein, which is under the 30 g target.",
+      "difficulty": "hard",
+      "source_document": "Dish: Pilaf or Rice with Meat\nType: Homemade food\nCooking method: boiled and fried\nIngredients: rice, meat, onions, cucumber, tomato, fried plantain\nPortions: rice:300g, meat:100g, vegetables:50g\nCalories: 600 kcal\nProtein: 25.0g\nFat: 15.0g\nCarbohydrates: 85.0g",
+      "attempts_needed": 1
+    },
+    {
+      "id": "qa_035",
+      "question": "What is the fat‑to‑protein ratio of the Stir‑fried Crustaceans with Vegetables dish?",
+      "answer": "The dish contains 15 g of fat and 25 g of protein, giving a fat‑to‑protein ratio of 0.6.",
+      "difficulty": "hard",
+      "source_document": "Dish: Stir-fried Crustaceans with Vegetables\nType: Homemade food\nCooking method: Stir-frying\nIngredients: crustaceans, potatoes, garlic, spices\nPortions: crustaceans:200g, potatoes:150g\nCalories: 350 kcal\nProtein: 25.0g\nFat: 15.0g\nCarbohydrates: 30.0g",
+      "attempts_needed": 3
+    },
+    {
+      "id": "qa_036",
+      "question": "Is Braised Meat with Fried Tofu a good choice for someone trying to keep their fat intake low?",
+      "answer": "Braised Meat with Fried Tofu contains 30 g of fat per serving, which is relatively high, so it would not be considered a good low‑fat option.",
+      "difficulty": "hard",
+      "source_document": "Dish: Braised Meat with Fried Tofu\nType: Restaurant food\nCooking method: braising and frying\nIngredients: braised meat, fried tofu, fried snacks, sauce\nPortions: meat:200g, fried tofu:100g, fried snacks:50g\nCalories: 600 kcal\nProtein: 25.0g\nFat: 30.0g\nCarbohydrates: 50.0g",
+      "attempts_needed": 1
+    },
+    {
+      "id": "qa_037",
+      "question": "I ate a homemade steamed Purple Sweet Potato Bun. How much fat does it contain?",
+      "answer": "The document lists the fat content of Purple Sweet Potato Buns as 5.0 g.",
+      "difficulty": "easy",
+      "source_document": "Dish: Purple Sweet Potato Buns\nType: Homemade food\nCooking method: steamed\nIngredients: purple sweet potato, flour, sugar, yeast\nPortions: purple sweet potato:200g, flour:150g, sugar:30g\nCalories: 250 kcal\nProtein: 4.0g\nFat: 5.0g\nCarbohydrates: 45.0g",
+      "attempts_needed": 3
+    },
+    {
+      "id": "qa_038",
+      "question": "Is the Matcha Birthday Cake a good option for boosting protein while keeping carbs low?",
+      "answer": "No, the cake provides only 5 g of protein but 50 g of carbohydrates, resulting in a low protein‑to‑carb ratio, so it isn’t ideal for boosting protein while keeping carbs low.",
+      "difficulty": "hard",
+      "source_document": "Dish: Matcha Birthday Cake\nType: Homemade food\nCooking method: baking\nIngredients: matcha, flour, sugar, butter, cherries\nPortions: cake:200g, cherries:50g\nCalories: 350 kcal\nProtein: 5.0g\nFat: 15.0g\nCarbohydrates: 50.0g",
+      "attempts_needed": 1
+    },
+    {
+      "id": "qa_039",
+      "question": "Is the Assorted Meat Cuts meal suitable for a low‑carb diet given its macronutrient breakdown?",
+      "answer": "Yes, the Assorted Meat Cuts is suitable for a low‑carb diet because it contains 0 g of carbohydrates. It is high in protein (70 g) and fat (60 g), so while it fits a low‑carb plan, the high fat content may be a consideration depending on your overall dietary goals.",
+      "difficulty": "hard",
+      "source_document": "Dish: Assorted Meat Cuts\nType: Raw vegetables and fruits\nCooking method: Raw\nIngredients: beef, pork\nPortions: beef:500g, pork:300g\nCalories: 800 kcal\nProtein: 70.0g\nFat: 60.0g\nCarbohydrates: 0.0g",
+      "attempts_needed": 1
+    },
+    {
+      "id": "qa_040",
+      "question": "I just ate a serving of Sweet Spiced Dumplings as a snack—does that count as a high‑fat food?",
+      "answer": "A 250 g serving of Sweet Spiced Dumplings contains 15 g of fat. Since each gram of fat provides about 9 kcal, the fat contributes roughly 135 kcal, which is about 45 % of the total 300 kcal per serving. That proportion indicates the dish is relatively high in fat.",
+      "difficulty": "hard",
+      "source_document": "Dish: Sweet Spiced Dumplings\nType: Homemade food\nCooking method: Fried or baked\nIngredients: flour, sugar, spices, oil\nPortions: dumplings:250g\nCalories: 300 kcal\nProtein: 5.0g\nFat: 15.0g\nCarbohydrates: 40.0g",
+      "attempts_needed": 2
+    },
+    {
+      "id": "qa_041",
+      "question": "I ate 350 g of plain flour. According to its nutrition facts, how much protein does that serving contain?",
+      "answer": "The document states that a 350 g portion of flour provides 10.0 g of protein. No definition of \"high‑protein\" is given in the document, so it only reports the amount.",
+      "difficulty": "easy",
+      "source_document": "Dish: Flour\nType: Homemade food\nCooking method: Raw\nIngredients: flour\nPortions: flour:350g\nCalories: 350 kcal\nProtein: 10.0g\nFat: 1.0g\nCarbohydrates: 75.0g",
+      "attempts_needed": 3
+    },
+    {
+      "id": "qa_042",
+      "question": "I had a boiled root vegetable dish for lunch; is the root vegetable dish low in fat?",
+      "answer": "The root vegetable dish contains 0.5 g of fat.",
+      "difficulty": "hard",
+      "source_document": "Dish: Root Vegetable Dish\nType: Homemade food\nCooking method: boiled or steamed\nIngredients: root vegetable\nPortions: root vegetable:300g\nCalories: 200 kcal\nProtein: 4g\nFat: 0.5g\nCarbohydrates: 45g",
+      "attempts_needed": 2
+    },
+    {
+      "id": "qa_043",
+      "question": "How much fat does the Tofu Rice Bowl contain per serving?",
+      "answer": "The Tofu Rice Bowl contains 10.0 g of fat per serving.",
+      "difficulty": "easy",
+      "source_document": "Dish: Tofu Rice Bowl\nType: Homemade food\nCooking method: boiled\nIngredients: tofu, rice, milk\nPortions: tofu:200g, rice:150g\nCalories: 350 kcal\nProtein: 15.0g\nFat: 10.0g\nCarbohydrates: 50.0g",
+      "attempts_needed": 2
+    },
+    {
+      "id": "qa_044",
+      "question": "What is the fat content in a 300 g serving of stuffed arepas?",
+      "answer": "A 300 g serving of stuffed arepas contains 15 g of fat.",
+      "difficulty": "easy",
+      "source_document": "Dish: Stuffed Arepas\nType: Homemade food\nCooking method: Pan-fried\nIngredients: cornmeal, meat, cheese, spices\nPortions: arepas:300g\nCalories: 300 kcal\nProtein: 10.0g\nFat: 15.0g\nCarbohydrates: 35.0g",
+      "attempts_needed": 3
+    },
+    {
+      "id": "qa_045",
+      "question": "I had braised pork knuckle with noodles for lunch—how much fat does that meal have?",
+      "answer": "The braised pork knuckle with noodles contains 40.0 g of fat.",
+      "difficulty": "easy",
+      "source_document": "Dish: Braised Pork Knuckle with Noodles\nType: Restaurant food\nCooking method: braising\nIngredients: pork knuckle, noodles, soy sauce, vegetables\nPortions: pork knuckle:300g, noodles:100g\nCalories: 600 kcal\nProtein: 30.0g\nFat: 40.0g\nCarbohydrates: 50.0g",
+      "attempts_needed": 3
+    },
+    {
+      "id": "qa_046",
+      "question": "Is Spicy Beef Tofu Stew a good meal for weight loss given its fat‑to‑protein ratio?",
+      "answer": "The stew provides 40 g of protein and 25 g of fat, giving a fat‑to‑protein ratio of about 0.6. That’s a relatively high protein amount with moderate fat, which can be suitable for weight‑loss diets when eaten in appropriate portions, so it can be a good choice for weight loss.",
+      "difficulty": "hard",
+      "source_document": "Dish: Spicy Beef Tofu Stew\nType: Homemade food\nCooking method: stewing\nIngredients: beef, tofu, vegetables, noodles, spices\nPortions: beef:200g, tofu:100g, vegetables:150g, noodles:100g\nCalories: 600 kcal\nProtein: 40.0g\nFat: 25.0g\nCarbohydrates: 50.0g",
+      "attempts_needed": 1
+    },
+    {
+      "id": "qa_047",
+      "question": "I just ate a Savory Potato Cake. Does it contain a lot of fat?",
+      "answer": "The Savory Potato Cake contains 15 g of fat. This is higher than its protein content (8 g) and close to half of its carbohydrate amount (35 g), indicating that fat is the dominant macronutrient in this dish.",
+      "difficulty": "hard",
+      "source_document": "Dish: Savory Potato Cake\nType: Restaurant food\nCooking method: Baked\nIngredients: potato, cream, chives\nPortions: potato:200g, cream:50g, chives:10g\nCalories: 300 kcal\nProtein: 8.0g\nFat: 15.0g\nCarbohydrates: 35.0g",
+      "attempts_needed": 2
+    },
+    {
+      "id": "qa_048",
+      "question": "What is the protein‑to‑fat ratio in the Stir‑fried Pork with Dried Chili dish?",
+      "answer": "The dish contains 30 g of protein and 25 g of fat. Dividing protein by fat gives 30 ÷ 25 ≈ 1.2, so the protein‑to‑fat ratio is about 1.2 : 1.",
+      "difficulty": "hard",
+      "source_document": "Dish: Stir-fried Pork with Dried Chili\nType: Homemade food\nCooking method: Stir-frying\nIngredients: pork, dried chili, garlic, green onions\nPortions: pork:300g, dried chili:20g, vegetables:30g\nCalories: 450 kcal\nProtein: 30.0g\nFat: 25.0g\nCarbohydrates: 20.0g",
+      "attempts_needed": 3
+    },
+    {
+      "id": "qa_049",
+      "question": "How much fat does the restaurant dish Crab with Noodles contain?",
+      "answer": "Crab with Noodles contains 30.0 g of fat.",
+      "difficulty": "easy",
+      "source_document": "Dish: Crab with Noodles\nType: Restaurant food\nCooking method: boiled and stir-fried\nIngredients: crab, noodles, vegetables, sauce\nPortions: crab:500g, noodles:200g, vegetables:100g\nCalories: 800 kcal\nProtein: 60.0g\nFat: 30.0g\nCarbohydrates: 50.0g",
+      "attempts_needed": 2
+    },
+    {
+      "id": "qa_050",
+      "question": "Is Moutai Ice Cream relatively high in fat compared to its protein content?",
+      "answer": "Yes. Moutai Ice Cream contains 7 g of fat and only 2 g of protein per 75 g serving, meaning it has more than three times as much fat as protein, so it is relatively high in fat.",
+      "difficulty": "hard",
+      "source_document": "Dish: Moutai Ice Cream\nType: Packaged food\nCooking method: frozen\nIngredients: cream, sugar, Moutai liquor, matcha powder\nPortions: ice cream:75g\nCalories: 150 kcal\nProtein: 2.0g\nFat: 7.0g\nCarbohydrates: 20.0g",
+      "attempts_needed": 1
+    },
+    {
+      "id": "qa_051",
+      "question": "I just had a slice of blueberry shortcake. How many grams of fat does it have?",
+      "answer": "The blueberry shortcake contains 15.0 g of fat.",
+      "difficulty": "easy",
+      "source_document": "Dish: Blueberry Shortcake\nType: Homemade food\nCooking method: Baking\nIngredients: cream, blueberries, cake\nPortions: cream:100g, blueberries:50g, cake:200g\nCalories: 350 kcal\nProtein: 5.0g\nFat: 15.0g\nCarbohydrates: 50.0g",
+      "attempts_needed": 3
+    },
+    {
+      "id": "qa_053",
+      "question": "Is Fried Fish and Sliced Meat a good meal for muscle gain considering its protein and fat amounts?",
+      "answer": "Fried Fish and Sliced Meat provides 40 g of protein, which is a solid amount for supporting muscle growth, but it also contains 50 g of fat and 800 kcal total, making it relatively high in fat and calories. It can help with muscle gain if you need the protein, but the high fat content may be a concern if you're trying to keep overall calorie and fat intake low.",
+      "difficulty": "hard",
+      "source_document": "Dish: Fried Fish and Sliced Meat\nType: Restaurant food\nCooking method: Frying\nIngredients: fried fish, sliced meat\nPortions: fried fish:300g, sliced meat:200g\nCalories: 800 kcal\nProtein: 40.0g\nFat: 50.0g\nCarbohydrates: 30.0g",
+      "attempts_needed": 1
+    },
+    {
+      "id": "qa_054",
+      "question": "Is crawfish rice a good option for a high‑protein, low‑fat meal?",
+      "answer": "Crawfish rice provides 40 g of protein and 20 g of fat, giving a protein‑to‑fat ratio of 2:1. This makes it relatively high in protein and moderate in fat, so it can be considered a good high‑protein, lower‑fat choice (though it still contains 600 kcal total).",
+      "difficulty": "hard",
+      "source_document": "Dish: Crawfish Rice\nType: Homemade food\nCooking method: stir-fried\nIngredients: crawfish, rice, green onions, sauce\nPortions: crawfish:300g, rice:200g, sauce:50g\nCalories: 600 kcal\nProtein: 40.0g\nFat: 20.0g\nCarbohydrates: 60.0g",
+      "attempts_needed": 1
+    },
+    {
+      "id": "qa_055",
+      "question": "Considering it has 25 g of protein and 20 g of fat, is Sushi Cake a good option for someone who wants to boost protein intake while keeping fat low?",
+      "answer": "Sushi Cake provides 25 g of protein and 20 g of fat, so the protein is only slightly higher than the fat. It can help increase protein intake, but the fat content is moderate, making it less ideal for a strict low‑fat diet.",
+      "difficulty": "hard",
+      "source_document": "Dish: Sushi Cake\nType: Restaurant food\nCooking method: Layered and assembled\nIngredients: rice, fish, salmon roe, vegetables, sauce\nPortions: rice:200g, fish:150g, toppings:50g\nCalories: 500 kcal\nProtein: 25.0g\nFat: 20.0g\nCarbohydrates: 60.0g",
+      "attempts_needed": 1
+    },
+    {
+      "id": "qa_056",
+      "question": "Can you tell me how many grams of carbohydrates are in the homemade Rice Rolls with Soup?",
+      "answer": "The Rice Rolls with Soup contain 70.0 g of carbohydrates.",
+      "difficulty": "easy",
+      "source_document": "Dish: Rice Rolls with Soup\nType: Homemade food\nCooking method: steamed and boiled\nIngredients: rice rolls, pork, broth, cilantro, egg\nPortions: rice rolls:300g, soup:300g\nCalories: 600 kcal\nProtein: 30.0g\nFat: 20.0g\nCarbohydrates: 70.0g",
+      "attempts_needed": 3
+    },
+    {
+      "id": "qa_057",
+      "question": "I had a Milk Bar Bun, how many grams of fat does it contain?",
+      "answer": "The Milk Bar Bun contains 5.0 g of fat per 100 g serving.",
+      "difficulty": "easy",
+      "source_document": "Dish: Milk Bar Bun\nType: Packaged food\nCooking method: Baked\nIngredients: flour, sugar, milk, yeast, butter\nPortions: bun:100g\nCalories: 250 kcal\nProtein: 8.0g\nFat: 5.0g\nCarbohydrates: 45.0g",
+      "attempts_needed": 2
+    },
+    {
+      "id": "qa_058",
+      "question": "I had Grilled Meat with Corn at a restaurant; how many grams of fat does it contain?",
+      "answer": "Grilled Meat with Corn contains 20.0 g of fat.",
+      "difficulty": "easy",
+      "source_document": "Dish: Grilled Meat with Corn\nType: Restaurant food\nCooking method: Grilling\nIngredients: beef, corn, sauce\nPortions: meat:200g, corn:150g\nCalories: 500 kcal\nProtein: 30.0g\nFat: 20.0g\nCarbohydrates: 40.0g",
+      "attempts_needed": 2
+    },
+    {
+      "id": "qa_059",
+      "question": "How many grams of protein are in the Grilled Chicken Skewers with Sides?",
+      "answer": "The Grilled Chicken Skewers with Sides contain 50.0 grams of protein.",
+      "difficulty": "easy",
+      "source_document": "Dish: Grilled Chicken Skewers with Sides\nType: Restaurant food\nCooking method: grilling and frying\nIngredients: chicken, potatoes, breaded chicken patty, sauce\nPortions: chicken skewers:200g, fried potatoes:150g, breaded chicken:150g\nCalories: 800 kcal\nProtein: 50.0g\nFat: 40.0g\nCarbohydrates: 60.0g",
+      "attempts_needed": 1
+    },
+    {
+      "id": "qa_060",
+      "question": "Does Stir-fried Sweet and Sour Vegetables contain a lot of fat?",
+      "answer": "According to the document, Stir-fried Sweet and Sour Vegetables has 20.0 g of fat per serving.",
+      "difficulty": "easy",
+      "source_document": "Dish: Stir-fried Sweet and Sour Vegetables\nType: Restaurant food\nCooking method: Stir-frying\nIngredients: vegetables, sauce, green onions\nPortions: vegetables:300g, sauce:50g\nCalories: 400 kcal\nProtein: 10.0g\nFat: 20.0g\nCarbohydrates: 50.0g",
+      "attempts_needed": 2
+    }
+  ]
+}
